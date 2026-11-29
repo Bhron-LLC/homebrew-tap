@@ -16,9 +16,12 @@ Already have apw from `bendews/tap`? Switch with:
 ```bash
 brew services stop apw
 brew uninstall apw
+brew untap bendews/tap
 brew install bhron-llc/tap/apw
 brew services start apw
 ```
+
+Removing the `bendews/tap` tap matters: with both taps installed, Homebrew can't tell which `apw` you mean, and `brew services start apw` fails.
 
 apw is licensed under GPL-3.0-or-later, and so is the fork.
 

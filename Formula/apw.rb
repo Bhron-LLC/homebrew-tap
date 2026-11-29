@@ -4,6 +4,7 @@ class Apw < Formula
   url "https://github.com/Bhron-LLC/apw.git",
       tag:      "v1.1.1-bhron.1",
       revision: "946ef7306c117ca479b6b5600c5960799be39526"
+  version "1.1.1-bhron.1"
   license "GPL-3.0-or-later"
   head "https://github.com/Bhron-LLC/apw.git", branch: "fix/coexist-with-regular-browser"
 
