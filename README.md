@@ -1,6 +1,11 @@
 # Bhron Homebrew tap
 
-Homebrew formulas from [Bhron, LLC](https://bhron.org).
+Homebrew formulas and casks from [Bhron, LLC](https://bhron.org). Install anything here with
+`brew install bhron-llc/tap/<name>`.
+
+| Name | What it is |
+|---|---|
+| [apw](#apw) | apw with Bhron's fix so your regular browser still opens from its Dock icon. Temporary: retired once the fix ships in the official apw. |
 
 ## apw
 
