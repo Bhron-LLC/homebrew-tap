@@ -1,0 +1,25 @@
+# Bhron Homebrew tap
+
+Homebrew formulas from [Bhron, LLC](https://bhron.org).
+
+## apw
+
+[apw](https://github.com/bendews/apw) by Ben Dews, built from [Bhron's fork](https://github.com/Bhron-LLC/apw) with one fix: apw's hidden browser runs from its own copy of the app, so your regular browser (for example Chrome) still opens from its Dock icon while apw runs. The fix is proposed upstream in [bendews/apw#83](https://github.com/bendews/apw/pull/83); once it ships there, you can switch back to the official tap.
+
+```bash
+brew install bhron-llc/tap/apw
+brew services start apw
+```
+
+Already have apw from `bendews/tap`? Switch with:
+
+```bash
+brew services stop apw
+brew uninstall apw
+brew install bhron-llc/tap/apw
+brew services start apw
+```
+
+apw is licensed under GPL-3.0-or-later, and so is the fork.
+
+Used by [Apple Passwords for Alfred](https://github.com/Bhron-LLC/alfred-apple-passwords-apw).
