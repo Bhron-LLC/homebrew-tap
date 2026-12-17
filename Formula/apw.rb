@@ -2,11 +2,11 @@ class Apw < Formula
   desc "CLI for Apple Passwords (iCloud Keychain), with Bhron's browser fix"
   homepage "https://github.com/Bhron-LLC/apw"
   url "https://github.com/Bhron-LLC/apw.git",
-      tag:      "v1.1.1-bhron.1",
-      revision: "946ef7306c117ca479b6b5600c5960799be39526"
-  version "1.1.1-bhron.1"
+      tag:      "v1.1.1-bhron.2",
+      revision: "7f43da6604097833e3c36e9cc7f35d80b0b62cc3"
+  version "1.1.1-bhron.2"
   license "GPL-3.0-or-later"
-  head "https://github.com/Bhron-LLC/apw.git", branch: "fix/coexist-with-regular-browser"
+  head "https://github.com/Bhron-LLC/apw.git", branch: "bhron"
 
   depends_on "deno" => :build
   depends_on :macos
